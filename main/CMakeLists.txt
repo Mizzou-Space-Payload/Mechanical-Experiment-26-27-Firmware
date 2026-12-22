@@ -1,0 +1,17 @@
+idf_component_register(
+	SRCS 
+		"Mechanical-Experiment-26-27-Firmware.c"
+		"tasks/logger_task.c"
+		"tasks/sensor_task.c"
+		"common/i2c_bus.c"
+		"common/spi_bus.c"
+		"drivers/npi19_driver.c"
+		"drivers/tca9548a.c"
+	INCLUDE_DIRS 
+		"."
+		"tasks"
+		"drivers"
+		"common"
+	REQUIRES
+		driver
+	)

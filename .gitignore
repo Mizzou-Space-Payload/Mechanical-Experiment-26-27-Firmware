@@ -1,0 +1,12 @@
+# ESP-IDF build output
+/build/
+
+# ESP-IDF configuration
+/sdkconfig
+/sdkconfig.old
+
+# Managed components
+/managed_components/
+
+# Python cache
+__pycache__/
